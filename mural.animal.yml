@@ -1,0 +1,11 @@
+# Text configuration for the text-guided cross-modal diffusion model
+
+
+MAX_TEXT_LENGTH: 32
+TEXT_DIM: 512
+TEXT_HEADS: 8
+TEXT_LAYERS: 6
+TEXT_VOCAB_SIZE: 49408
+
+
+CAPTION: datasets/dunhuang/caption.json
